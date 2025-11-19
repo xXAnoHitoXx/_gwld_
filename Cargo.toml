@@ -1,0 +1,14 @@
+[package]
+name = "gwld"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.17.2"
+bevy_egui = "0.38.0"
+dirs = "6.0.0"
+git2 = "0.20.2"
+rsa = "0.9.8"
+rusqlite = "0.37.0"
+serde = "1.0.228"
+toml = "0.9.8"
